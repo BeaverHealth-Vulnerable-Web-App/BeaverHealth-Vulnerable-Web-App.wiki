@@ -1,5 +1,3 @@
-# BeaverHealth Vulnerable Web App Wiki
-
 This wiki serves as a resource for learning about web security vulnerabilities through the **BeaverHealth** application.
 
 ## Vulnerability Guides
