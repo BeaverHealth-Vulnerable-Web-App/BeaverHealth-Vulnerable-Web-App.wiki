@@ -1,4 +1,4 @@
-# Broken Access Control - Basic Guide
+# Guide: Broken Access Control
 
 ## Overview
 This guide will help you understand and exploit the Broken Access Control vulnerability in the application.
