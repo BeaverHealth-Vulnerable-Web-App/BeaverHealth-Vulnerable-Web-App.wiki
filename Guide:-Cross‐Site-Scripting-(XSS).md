@@ -6,7 +6,7 @@ This guide will help you understand and exploit both the Stored and Reflective C
 
 ## Vulnerability Toggles
 
-By default, the application implements input sanitization on the Patient Feedback page for both comment storage and comment search. To make the application vulnerable to Stored and Reflective XSS, navigate to the **Vulnerability Toggles** page and enable the *Stored Cross-Site Scripting* and the *Reflective Cross-Site Scripting* toggles. Once enabled, input sanitization will be turned off and the Patient Feedback page can now be exploited via **injection**.
+By default, the application implements input sanitization on the Patient Feedback page for both comment storage and comment search. To make the application vulnerable to Stored and Reflective XSS, navigate to the **Vulnerability Toggles** page and enable the *Stored Cross-Site Scripting* and the *Reflective Cross-Site Scripting* toggles. Once enabled, input sanitization will be turned off and the Patient Feedback page can now be exploited via injection.
 
 ## Discovering/Exploiting Both Stored and Reflective XSS
 
@@ -44,12 +44,12 @@ When you are discovering both types of XSS within an application, the same metho
 
 ## Summary
 
-By enabling both of the Cross-Site Scripting vulnerabilities, you were able to:
+By enabling both of the XSS vulnerabilities, you were able to:
 
 - Find how to identify input points for an XSS Vulnerability
 - How to exploit both the Stored and Reflective XSS vulnerability after the identification of input points on a web application
 
-This demonstrates why proper sanitization and user input validation are crucial in applications that store user data.
+This demonstrates why proper sanitization and user input validation are crucial in applications that store user data and have other users retrieving the data.
 
 ## References
 
