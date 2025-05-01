@@ -16,7 +16,7 @@ Check out our vulnerability guides for detailed explanations and exploitation st
 
 - [Broken Access Control](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Broken-Access-Control)
 - ~~[SQL Injection]()~~
-- ~~[Cross-Site Scripting (XSS)]()~~
+- [Cross-Site Scripting (XSS)](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Cross-Site-Scripting-(XSS))
 - ~~[Command Injection]()~~
 - ~~[Unrestricted File Upload]()~~
 
