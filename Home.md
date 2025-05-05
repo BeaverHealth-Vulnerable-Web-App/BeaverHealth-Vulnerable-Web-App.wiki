@@ -2,21 +2,13 @@
 
 This wiki serves as a resource for learning about web security vulnerabilities through the **BeaverHealth** application.
 
-## Vulnerability Education Documentation
-
-- ~~[Broken Access Control]()~~
-- ~~[SQL Injection]()~~
-- ~~[Cross-Site Scripting (XSS)]()~~
-- ~~[Command Injection]()~~
-- ~~[Unrestricted File Upload]()~~
-
 ## Vulnerability Exploit Guides
 
 Check out our vulnerability guides for detailed explanations and exploitation steps:
 
 - [Broken Access Control](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Broken-Access-Control)
+- [Cross-Site Scripting](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Cross%E2%80%90Site-Scripting-(XSS))
 - ~~[SQL Injection]()~~
-- [Cross-Site Scripting (XSS)](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Cross-Site-Scripting-(XSS))
 - ~~[Command Injection]()~~
 - ~~[Unrestricted File Upload]()~~
 
