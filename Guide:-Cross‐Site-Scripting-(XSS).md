@@ -2,15 +2,15 @@
 
 ## Overview
 
-This guide will help you understand and exploit both the Stored and Reflective Cross-Site Scripting (XSS) vulnerabilities in the application.
+This guide will help you understand and exploit both the Stored and Reflected Cross-Site Scripting (XSS) vulnerabilities in the application.
 
 ## Vulnerability Toggles
 
-By default, the application implements input sanitization on the Patient Feedback page for both comment storage and comment search. To make the application vulnerable to Stored and Reflective XSS, navigate to the **Vulnerability Toggles** page and enable the *Stored Cross-Site Scripting* and the *Reflective Cross-Site Scripting* toggles. Once enabled, input sanitization will be turned off and the Patient Feedback page can now be exploited via injection.
+By default, the application implements input sanitization on the Patient Feedback page for comment storage and search. To make the application vulnerable to Stored and Reflected XSS, navigate to the **Vulnerability Toggles** page and enable the *Stored Cross-Site Scripting* and the *Reflected Cross-Site Scripting* toggles. Once enabled, input sanitization will be turned off, and the Patient Feedback page can now be exploited via injection.
 
-## Discovering/Exploiting Both Stored and Reflective XSS
+## Discovering/Exploiting Both Stored and Reflected XSS
 
-When you are discovering both types of XSS within an application, the same method is applied but looking at the distinction in persistence of the outputs will be the telling difference. Along with that, when you are discovering if an application has an XSS vulnerability, you are also exploiting it as well.
+When you discover both types of XSS within an application, the same method is applied, but the telling difference is the distinction in persistence of the outputs. In addition, when you discover an application has an XSS vulnerability, you are also exploiting it.
 
 ### Step 1: Identify User Inputs
 
@@ -26,12 +26,12 @@ When you are discovering both types of XSS within an application, the same metho
 - Keeping the console up, start commenting within the *Add Comment* input section and select any patient from the dropdown, but when you are going to write the comment write this: `<script>console.log("Hello World!");</script>` and click the **SUBMIT FEEDBACK** button.
 - After the page refreshes, notice three things that have happened:
     1. The comment you typed isn't appearing on the webpage.
-        - This is because the text that we entered was valid JavaScript code to the browser and since JavaScript by itself isn't visible, it isn't shown but executed instead
+        - This is because the text that we entered was valid JavaScript code to the browser, and since JavaScript by itself isn't visible, it isn't shown but executed instead
     2. Within the **Console** tool, you can see the text that we typed in within the `console.log` function appears since the code we injected was executed.
-    3. No matter how many times you refresh the page, the comment text will not show and the output to the **Console** will be the same.
+    3. No matter how many times you refresh the page, the comment text will not sho,w and the output to the **Console** will be the same.
 - We now know that this is a Stored XSS Vulnerability due to the persistence of the code that we injected.
 
-#### Step 2.2: Discovering/Exploiting Reflective XSS
+#### Step 2.2: Discovering/Exploiting Reflected XSS
 
 - Open up the development console (if not opened already) within your browser by pressing `F12` and navigating to the **Console** tool and notice how no output is there.
 - Keeping the console up, go to the *Search Comments* section and write this as the search name: `<script>console.log("Hello World!");</script>` and click the **SEARCH** button.
@@ -40,14 +40,14 @@ When you are discovering both types of XSS within an application, the same metho
         - This is because the text that we entered was valid JavaScript code to the browser and since JavaScript by itself isn't visible, it isn't shown but executed instead
     2. Within the **Console** tool, you can see the text that we typed in within the `console.log` function appears since the code we injected was executed.
     3. However, if you click on the **SEE ALL POSTS** button, this code will disappear.
-- We now know that this is a Reflective XSS Vulnerability due to the non-persistence of the code that we injected.
+- We now know that this is a Reflected XSS Vulnerability due to the non-persistence of the code that we injected.
 
 ## Summary
 
 By enabling both of the XSS vulnerabilities, you were able to:
 
 - Find how to identify input points for an XSS Vulnerability
-- How to exploit both the Stored and Reflective XSS vulnerability after the identification of input points on a web application
+- How to exploit both the Stored and Reflected XSS vulnerability after the identification of input points on a web application
 
 This demonstrates why proper sanitization and user input validation are crucial in applications that store user data and have other users retrieving the data.
 
