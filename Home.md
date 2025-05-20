@@ -2,7 +2,7 @@
 
 This wiki serves as a resource for learning about web security vulnerabilities through the **BeaverHealth** application.
 
-## Vulnerability Exploit Guides
+## Vulnerability Exploitation Guides
 
 Check out our vulnerability guides for detailed explanations and exploitation steps:
 
@@ -12,7 +12,7 @@ Check out our vulnerability guides for detailed explanations and exploitation st
 - [Unrestricted File Upload](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Unrestricted-File-Upload)
 - ~[Command Injection]()~
 
-## Vulnerability Educational Documentation
+## Educational Material
 
 - [Broken Access Control](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Broken-Access-Control)
 - ~[Cross-Site Scripting]()~
