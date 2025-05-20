@@ -1,4 +1,6 @@
-# Add Medical Records - Malicious File Upload Guide
+I WILL EDIT THIS
+
+# Guide: Unrestricted File Upload
 
 ## Overview:
 This guide demonstrates how to exploit the File Upload Vulnerability in the Add Medical Records page by uploading an .html file that runs JavaScript when opened. This simulates a realistic attack where a malicious file causes unintended behavior on a user's machine (not on the server), but when opened by a victim (e.g., a provider viewing patient files).
@@ -40,3 +42,10 @@ This guide demonstrates how to exploit the File Upload Vulnerability in the Add 
     * Load external scripts
     * Steal cookies via JavaScript
     * Trick users into enabling macros or launching malware
+
+Summary:
+By enabling the File Upload vulnerability, you were able to:
+Upload a file with malicious JavaScript
+Trigger the script when a victim opened the file in a browser
+Demonstrate how improper upload validation can lead to client-side attacks
+This reinforces the importance of server-side MIME type checks, sanitization, and file storage best practices to protect users from malicious uploads.
