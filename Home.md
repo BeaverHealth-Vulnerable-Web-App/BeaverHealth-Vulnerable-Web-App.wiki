@@ -10,7 +10,7 @@ Check out our vulnerability guides for detailed explanations and exploitation st
 - [Cross-Site Scripting](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Cross%E2%80%90Site-Scripting-(XSS))
 - [SQL Injection](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-SQL-Injection)
 - [Unrestricted File Upload](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Unrestricted-File-Upload)
-- ~[Command Injection]()~
+- [Command Injection](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Guide:-Command-Injection)
 
 ## Educational Material
 
