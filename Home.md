@@ -14,6 +14,7 @@ Check out our vulnerability guides for detailed explanations and exploitation st
 
 ## Educational Material
 
+- [Authentication](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Authentication)
 - [Broken Access Control](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Broken-Access-Control)
 - ~[Cross-Site Scripting]()~
 - ~[SQL Injection]()~
