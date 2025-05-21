@@ -10,17 +10,21 @@
     1. [Vulnerable Implementation: Patient Info Search](#vulnerable-implementation-patient-info-search)
     2. [Secure Implementation: Patient Info Search](#secure-implementation-patient-info-search)
 6. [Examples of Good and Bad Practice](#examples-of-good-and-bad-practice)
-7. [Additional Resources](#additional-resources)
-
+7. [Additional Resources](#additional-resources) 
 
 ## What is SQL Injection?
 
 SQL Injection (SQLi) is a vulnerability that allows attackers to interfere with the queries that an application makes to its database. It occurs when input data is improperly handled and inserted directly into a SQL query. A successful SQL injection attack can:
 
-- Bypass authentication  
-- Access, modify, or delete sensitive data  
-- Execute administrative operations  
-- In some cases, compromise the entire system
+* Bypass authentication
+
+* Access, modify, or delete sensitive data
+
+* Execute administrative operations
+
+* In some cases, compromise the entire system
+
+SQL is short for Structured Query Language, a language used by most web applications to manage user data. When an application fails to properly filter or escape SQL statements that include user input, it opens the door for an attacker to manipulate queries in dangerous ways.
 
 SQL injection is one of the most well-known web application security issues and remains a critical threat today.
 
@@ -58,6 +62,12 @@ SQL Injection vulnerabilities can lead to:
 * Privilege escalation
 
 * Full database or system compromise
+
+Real-world incidents:
+
+ * In 2009, a SQLi vulnerability at Heartland Payment Systems led to the theft of 130 million credit card numbers.
+
+ * In 2018, attackers used SQLi to steal 500,000 customer records from British Airways.
 
 According to the OWASP Top 10 (2021), injection vulnerabilities (like SQLi) are among the most critical security risks due to their frequency and impact.
 
