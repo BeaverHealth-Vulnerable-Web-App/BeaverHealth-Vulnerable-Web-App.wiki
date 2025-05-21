@@ -122,7 +122,7 @@ This version uses parameterized queries with ? bindings, preventing user input f
 
 ## Examples of Good and Bad Practice
 
-Bad Practice
+# Bad Practice
 
 PHP (No validation):
 ```
@@ -144,7 +144,7 @@ def get_records():
     name = request.args.get('name')
     return db.engine.execute(f"SELECT * FROM patients WHERE name = '{name}'")
 ```
-Good Practice
+# Good Practice
 
 PHP (Prepared statement):
 ```
