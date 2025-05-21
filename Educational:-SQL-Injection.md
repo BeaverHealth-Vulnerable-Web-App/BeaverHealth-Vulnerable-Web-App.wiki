@@ -14,6 +14,8 @@
 
 ## What is SQL Injection?
 
+SQL is short for Structured Query Language, a language used by most web applications to manage user data. When an application fails to properly filter or escape SQL statements that include user input, it opens the door for an attacker to manipulate queries in dangerous ways.
+
 SQL Injection (SQLi) is a vulnerability that allows attackers to interfere with the queries that an application makes to its database. It occurs when input data is improperly handled and inserted directly into a SQL query. A successful SQL injection attack can:
 
 * Bypass authentication
@@ -23,8 +25,6 @@ SQL Injection (SQLi) is a vulnerability that allows attackers to interfere with 
 * Execute administrative operations
 
 * In some cases, compromise the entire system
-
-SQL is short for Structured Query Language, a language used by most web applications to manage user data. When an application fails to properly filter or escape SQL statements that include user input, it opens the door for an attacker to manipulate queries in dangerous ways.
 
 SQL injection is one of the most well-known web application security issues and remains a critical threat today.
 
