@@ -17,7 +17,7 @@ Check out our vulnerability guides for detailed explanations and exploitation st
 - [Authentication](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Authentication)
 - [Broken Access Control](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Broken-Access-Control)
 - [Cross-Site Scripting](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Cross%E2%80%90Site-Scripting-(XSS))
-- ~[SQL Injection]()~
+- [SQL Injection](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-SQL-Injection)
 - [Unrestricted File Upload](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Unrestricted-File-Upload)
 - [Command Injection](https://github.com/BeaverHealth-Vulnerable-Web-App/BeaverHealth-Vulnerable-Web-App/wiki/Educational:-Command-Injection)
 
