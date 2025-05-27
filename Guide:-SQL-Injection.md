@@ -1,11 +1,11 @@
-Guide: SQL Injection (SQLi)
+#Guide: SQL Injection (SQLi)
 
-**Overview
+##Overview
 This guide outlines how to identify and exploit SQL Injection vulnerabilities in the BeaverHealth Vulnerable Web App (BHVWA). Two pages are affected when the SQL Injection toggle is turned ON:
 
-    Change Password
+*     Change Password
 
-    Patient Info
+*     Patient Info
 
 When this toggle is enabled, the application stops using Laravel's built-in query protection and executes raw, unsanitized SQL, allowing crafted input to manipulate the query structure.
 
