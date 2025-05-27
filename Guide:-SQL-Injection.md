@@ -1,6 +1,6 @@
-#Guide: SQL Injection (SQLi)
+# Guide: SQL Injection (SQLi)
 
-##Overview
+## Overview
 This guide outlines how to identify and exploit SQL Injection vulnerabilities in the BeaverHealth Vulnerable Web App (BHVWA). Two pages are affected when the SQL Injection toggle is turned ON:
 
 *     Change Password
