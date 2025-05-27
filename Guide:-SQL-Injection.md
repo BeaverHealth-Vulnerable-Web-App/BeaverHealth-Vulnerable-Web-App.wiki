@@ -46,7 +46,7 @@ Expected Behavior:
 
 *     This confirms that user verification is bypassed using SQL injection.
 
-Patient Info Page
+## Patient Info Page
 
 Step 1: Navigate to Patient Info (SQL still toggled ON)
 
