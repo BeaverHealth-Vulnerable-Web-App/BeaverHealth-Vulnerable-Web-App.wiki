@@ -1,4 +1,4 @@
-# Guide: Cross-Site Scripting (XSS)
+# Guide: SQL Injection
 
 ## Overview
 This guide outlines how to identify and exploit SQL Injection vulnerabilities in the BeaverHealth Vulnerable Web App (BHVWA). Two pages are affected when the SQL Injection toggle is turned ON: Change Password page and Patient Info page. 
