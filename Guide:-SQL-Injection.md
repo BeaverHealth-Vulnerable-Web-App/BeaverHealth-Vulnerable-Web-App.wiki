@@ -53,9 +53,9 @@ Step 1: Navigate to Patient Info (SQL still toggled ON)
 
 Step 2: Inject SQL Payload
 
-*     Enter: ' OR '1'='1
+-  Enter: ' OR '1'='1
 
-*     Click the Search button.
+-  Click the Search button.
 
 Expected Behavior:
 
