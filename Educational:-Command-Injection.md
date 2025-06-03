@@ -124,4 +124,10 @@ subprocess.run(['grep', user_input, 'records.txt'])`
 
 This avoids shell interpretation entirely.
 
+# Additional Resources
+
 Additional Resources
+
+- OWASP Top 10 – A03: Injection
+
+- CWE-77 – Command Injection
