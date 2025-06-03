@@ -13,7 +13,7 @@ Bad Practice
  Good Practice
 Additional Resources
 
-What is Command Injection?
+# What is Command Injection?
 
 Command Injection is a critical web vulnerability that occurs when an application sends untrusted user input directly to the system shell. If this input is not sanitized, attackers can execute arbitrary commands on the server. This can lead to data leaks, privilege escalation, or even full system compromise.
 
