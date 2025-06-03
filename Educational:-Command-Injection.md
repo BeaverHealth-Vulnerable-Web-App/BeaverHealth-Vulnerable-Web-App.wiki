@@ -1,18 +1,16 @@
-I WILL EDIT THIS
-
-Table of Contents
-What is Command Injection?
-Why it Matters
-Risks of Command Injection
-Mitigation and Best Practices
-Command Injection Vulnerability in BeaverHealth
-Command Injection Exploitation in BeaverHealth
-Injecting a Shell Command
+# Table of Contents
+1.  [What is Command Injection?]
+2.  [Why it Matters]
+3.  [Risks of Command Injection]
+4.  [Mitigation and Best Practices]
+5.  [Command Injection Vulnerability in BeaverHealth]
+6.  [ Command Injection Exploitation in BeaverHealth]
+7.  [Injecting a Shell Command
 Viewing Environment Variables
-Input Filtering After Patch
-Examples of Good and Bad Practice
+ Input Filtering After Patch
+ Examples of Good and Bad Practice
 Bad Practice
-Good Practice
+ Good Practice
 Additional Resources
 
 What is Command Injection?
