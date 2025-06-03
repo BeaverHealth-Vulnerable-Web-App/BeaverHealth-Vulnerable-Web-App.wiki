@@ -1,5 +1,3 @@
-I WILL EDIT THIS
-
 # Guide: Unrestricted File Upload
 
 ## Overview:
